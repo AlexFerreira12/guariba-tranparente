@@ -1,6 +1,6 @@
 {
   "origem": "sapl-api",
-  "atualizadoEm": "2026-11-29",
+  "atualizadoEm": "2026-11-30",
   "cobertura": "Matérias de 2025 e 2026 devolvidas pela API pública do SAPL de Guariba na última coleta; tramitação, votações e sanção não auditadas automaticamente.",
   "anos": {
     "2025": 371,
@@ -47,22 +47,47 @@
         "Prefeito Municipal"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-11-17",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11701",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 3,
+      "votacoes": [
+        {
+          "id": 2272,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T16:48:34.351298-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11701"
+        }
+      ],
+      "totalTramitacoes": 5,
       "andamento": {
-        "id": 32048,
-        "data": "2026-11-27",
-        "status": "Proposição inclusa na Ordem do Dia",
-        "descricao": "INCLUSO PARA LEITURA, DISCUSSÃO E VOTAÇÃO NA 20ª SESSÃO EXTRAORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32110,
+        "data": "2026-11-30",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11701"
       },
       "historico": [
+        {
+          "id": 32110,
+          "data": "2026-11-30",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11701"
+        },
+        {
+          "id": 32109,
+          "data": "2026-11-30",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11701"
+        },
         {
           "id": 32048,
           "data": "2026-11-27",
@@ -109,15 +134,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32038,
-        "data": "2026-11-16",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32066,
+        "data": "2026-11-17",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11699"
       },
       "historico": [
+        {
+          "id": 32066,
+          "data": "2026-11-17",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11699"
+        },
+        {
+          "id": 32063,
+          "data": "2026-11-16",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11699"
+        },
         {
           "id": 32038,
           "data": "2026-11-16",
@@ -150,22 +189,47 @@
         "Cassio Santa Cruz"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-11-16",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11698",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 2,
+      "votacoes": [
+        {
+          "id": 2269,
+          "resultado": "Aprovado",
+          "sim": 9,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T14:03:35.096236-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11698"
+        }
+      ],
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32040,
-        "data": "2026-11-16",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA, DISCUSSÃO E VOTAÇÃO NO EXPEDIENTE DA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32072,
+        "data": "2026-11-17",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11698"
       },
       "historico": [
+        {
+          "id": 32072,
+          "data": "2026-11-17",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11698"
+        },
+        {
+          "id": 32067,
+          "data": "2026-11-16",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11698"
+        },
         {
           "id": 32040,
           "data": "2026-11-16",
@@ -217,22 +281,40 @@
         "Roberto Carósio Filho"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-11-16",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11697",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 2,
+      "votacoes": [
+        {
+          "id": 2268,
+          "resultado": "Aprovado",
+          "sim": 9,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T14:03:35.073790-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11697"
+        }
+      ],
+      "totalTramitacoes": 3,
       "andamento": {
-        "id": 32039,
+        "id": 32102,
         "data": "2026-11-16",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA, DISCUSSÃO E VOTAÇÃO NO EXPEDIENTE DA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "status": "Proposição aprovada",
+        "descricao": "MATÉRIA APROVADA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11697"
       },
       "historico": [
+        {
+          "id": 32102,
+          "data": "2026-11-16",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11697"
+        },
         {
           "id": 32039,
           "data": "2026-11-16",
@@ -272,15 +354,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32037,
-        "data": "2026-11-16",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32065,
+        "data": "2026-11-17",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11696"
       },
       "historico": [
+        {
+          "id": 32065,
+          "data": "2026-11-17",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11696"
+        },
+        {
+          "id": 32062,
+          "data": "2026-11-16",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11696"
+        },
         {
           "id": 32037,
           "data": "2026-11-16",
@@ -320,15 +416,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32036,
-        "data": "2026-11-16",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32064,
+        "data": "2026-11-17",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11695"
       },
       "historico": [
+        {
+          "id": 32064,
+          "data": "2026-11-17",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11695"
+        },
+        {
+          "id": 32061,
+          "data": "2026-11-16",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11695"
+        },
         {
           "id": 32036,
           "data": "2026-11-16",
@@ -405,22 +515,47 @@
         "Roberto Carósio Filho"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-11-09",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11692",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 2,
+      "votacoes": [
+        {
+          "id": 2259,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:19:53.270593-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11692"
+        }
+      ],
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32021,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32076,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11692"
       },
       "historico": [
+        {
+          "id": 32076,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11692"
+        },
+        {
+          "id": 32071,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11692"
+        },
         {
           "id": 32021,
           "data": "2026-11-09",
@@ -479,15 +614,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32017,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32060,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11691"
       },
       "historico": [
+        {
+          "id": 32060,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11691"
+        },
+        {
+          "id": 32054,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11691"
+        },
         {
           "id": 32017,
           "data": "2026-11-09",
@@ -527,15 +676,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32015,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32058,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11690"
       },
       "historico": [
+        {
+          "id": 32058,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11690"
+        },
+        {
+          "id": 32052,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11690"
+        },
         {
           "id": 32015,
           "data": "2026-11-09",
@@ -568,22 +731,47 @@
         "Roberto Carósio Filho"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-11-06",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11689",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 2,
+      "votacoes": [
+        {
+          "id": 2258,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:19:53.258945-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11689"
+        }
+      ],
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32020,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32075,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11689"
       },
       "historico": [
+        {
+          "id": 32075,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11689"
+        },
+        {
+          "id": 32070,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11689"
+        },
         {
           "id": 32020,
           "data": "2026-11-09",
@@ -616,22 +804,47 @@
         "Roberto Carósio Filho"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-11-06",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11688",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 2,
+      "votacoes": [
+        {
+          "id": 2257,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:19:53.247385-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11688"
+        }
+      ],
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32019,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32074,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11688"
       },
       "historico": [
+        {
+          "id": 32074,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11688"
+        },
+        {
+          "id": 32069,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11688"
+        },
         {
           "id": 32019,
           "data": "2026-11-09",
@@ -671,15 +884,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32016,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32059,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11687"
       },
       "historico": [
+        {
+          "id": 32059,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11687"
+        },
+        {
+          "id": 32053,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11687"
+        },
         {
           "id": 32016,
           "data": "2026-11-09",
@@ -719,15 +946,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32014,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32057,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11685"
       },
       "historico": [
+        {
+          "id": 32057,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11685"
+        },
+        {
+          "id": 32051,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11685"
+        },
         {
           "id": 32014,
           "data": "2026-11-09",
@@ -760,22 +1001,47 @@
         "Anselmo Gimenes"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-11-06",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11684",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 2,
+      "votacoes": [
+        {
+          "id": 2256,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:19:53.220422-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11684"
+        }
+      ],
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32018,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32073,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11684"
       },
       "historico": [
+        {
+          "id": 32073,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11684"
+        },
+        {
+          "id": 32068,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11684"
+        },
         {
           "id": 32018,
           "data": "2026-11-09",
@@ -815,15 +1081,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32013,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32056,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11683"
       },
       "historico": [
+        {
+          "id": 32056,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11683"
+        },
+        {
+          "id": 32050,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11683"
+        },
         {
           "id": 32013,
           "data": "2026-11-09",
@@ -863,15 +1143,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 4,
       "andamento": {
-        "id": 32012,
-        "data": "2026-11-09",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32055,
+        "data": "2026-11-10",
+        "status": "Para providências cabíveis",
+        "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11682"
       },
       "historico": [
+        {
+          "id": 32055,
+          "data": "2026-11-10",
+          "status": "Para providências cabíveis",
+          "descricao": "MATÉRIA ENCAMINHADA PARA O PODER EXECUTIVO PARA AÇÕES CABÍVEIS.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11682"
+        },
+        {
+          "id": 32049,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11682"
+        },
         {
           "id": 32012,
           "data": "2026-11-09",
@@ -947,22 +1241,61 @@
         "Roberto Carósio Filho"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-10-28",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11681",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 3,
+      "votacoes": [
+        {
+          "id": 2266,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:54:33.808230-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11681"
+        }
+      ],
+      "totalTramitacoes": 7,
       "andamento": {
-        "id": 31996,
-        "data": "2026-11-06",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "INCLUSO PARA LEITURA NA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32099,
+        "data": "2026-11-10",
+        "status": "Aguardando promulgação da lei",
+        "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11681"
       },
       "historico": [
+        {
+          "id": 32099,
+          "data": "2026-11-10",
+          "status": "Aguardando promulgação da lei",
+          "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11681"
+        },
+        {
+          "id": 32094,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11681"
+        },
+        {
+          "id": 32087,
+          "data": "2026-11-09",
+          "status": "Proposição inclusa na Ordem do Dia",
+          "descricao": "INCLUSA PARA VOTAÇÃO NA ORDEM DO DIA DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA MEDIANTE REQUERIMENTO DE URGÊNCIA APRESENTADO E APROVADO EM SESSÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11681"
+        },
+        {
+          "id": 32081,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11681"
+        },
         {
           "id": 31996,
           "data": "2026-11-06",
@@ -1000,22 +1333,61 @@
         "Prefeito Municipal"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-10-28",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11677",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 3,
+      "votacoes": [
+        {
+          "id": 2265,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:54:33.796026-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11677"
+        }
+      ],
+      "totalTramitacoes": 7,
       "andamento": {
-        "id": 31995,
-        "data": "2026-11-06",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "INCLUSO PARA LEITURA E DISCUSSÃO NA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32098,
+        "data": "2026-11-10",
+        "status": "Aguardando promulgação da lei",
+        "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11677"
       },
       "historico": [
+        {
+          "id": 32098,
+          "data": "2026-11-10",
+          "status": "Aguardando promulgação da lei",
+          "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11677"
+        },
+        {
+          "id": 32093,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11677"
+        },
+        {
+          "id": 32086,
+          "data": "2026-11-09",
+          "status": "Proposição inclusa na Ordem do Dia",
+          "descricao": "INCLUSA PARA VOTAÇÃO NA ORDEM DO DIA DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA MEDIANTE REQUERIMENTO DE URGÊNCIA APRESENTADO E APROVADO EM SESSÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11677"
+        },
+        {
+          "id": 32080,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11677"
+        },
         {
           "id": 31995,
           "data": "2026-11-06",
@@ -1053,22 +1425,61 @@
         "Prefeito Municipal"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-10-28",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11676",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 3,
+      "votacoes": [
+        {
+          "id": 2264,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:54:33.783948-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11676"
+        }
+      ],
+      "totalTramitacoes": 7,
       "andamento": {
-        "id": 31994,
-        "data": "2026-11-06",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "INCLUSO PARA LEITURA E DISCUSSÃO NA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32097,
+        "data": "2026-11-10",
+        "status": "Aguardando promulgação da lei",
+        "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11676"
       },
       "historico": [
+        {
+          "id": 32097,
+          "data": "2026-11-10",
+          "status": "Aguardando promulgação da lei",
+          "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11676"
+        },
+        {
+          "id": 32092,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11676"
+        },
+        {
+          "id": 32085,
+          "data": "2026-11-09",
+          "status": "Proposição inclusa na Ordem do Dia",
+          "descricao": "INCLUSA PARA VOTAÇÃO NA ORDEM DO DIA DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA MEDIANTE REQUERIMENTO DE URGÊNCIA APRESENTADO E APROVADO EM SESSÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11676"
+        },
+        {
+          "id": 32079,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11676"
+        },
         {
           "id": 31994,
           "data": "2026-11-06",
@@ -1106,22 +1517,61 @@
         "Prefeito Municipal"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-10-28",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11675",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 3,
+      "votacoes": [
+        {
+          "id": 2263,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:54:33.770924-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11675"
+        }
+      ],
+      "totalTramitacoes": 7,
       "andamento": {
-        "id": 31993,
-        "data": "2026-11-06",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "INCLUSO PARA LEITURA E DISCUSSÃO NA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32096,
+        "data": "2026-11-10",
+        "status": "Aguardando promulgação da lei",
+        "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11675"
       },
       "historico": [
+        {
+          "id": 32096,
+          "data": "2026-11-10",
+          "status": "Aguardando promulgação da lei",
+          "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11675"
+        },
+        {
+          "id": 32091,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11675"
+        },
+        {
+          "id": 32084,
+          "data": "2026-11-09",
+          "status": "Proposição inclusa na Ordem do Dia",
+          "descricao": "INCLUSA PARA VOTAÇÃO NA ORDEM DO DIA DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA MEDIANTE REQUERIMENTO DE URGÊNCIA APRESENTADO E APROVADO EM SESSÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11675"
+        },
+        {
+          "id": 32078,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11675"
+        },
         {
           "id": 31993,
           "data": "2026-11-06",
@@ -1159,22 +1609,61 @@
         "Prefeito Municipal"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-10-28",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11674",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 3,
+      "votacoes": [
+        {
+          "id": 2262,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:54:33.758755-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11674"
+        }
+      ],
+      "totalTramitacoes": 7,
       "andamento": {
-        "id": 31992,
-        "data": "2026-11-06",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "INCLUSO PARA LEITURA E DISCUSSÃO NA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32095,
+        "data": "2026-11-10",
+        "status": "Aguardando promulgação da lei",
+        "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11674"
       },
       "historico": [
+        {
+          "id": 32095,
+          "data": "2026-11-10",
+          "status": "Aguardando promulgação da lei",
+          "descricao": "MATÉRIA ENVIADA PARA O PODER EXECUTIVO PARA PROMULGAÇÃO DA LEI.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11674"
+        },
+        {
+          "id": 32090,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11674"
+        },
+        {
+          "id": 32083,
+          "data": "2026-11-09",
+          "status": "Proposição inclusa na Ordem do Dia",
+          "descricao": "INCLUSA PARA VOTAÇÃO NA ORDEM DO DIA DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA MEDIANTE REQUERIMENTO DE URGÊNCIA APRESENTADO E APROVADO EM SESSÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11674"
+        },
+        {
+          "id": 32077,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11674"
+        },
         {
           "id": 31992,
           "data": "2026-11-06",
@@ -1201,7 +1690,7 @@
     {
       "id": "sapl-11680",
       "saplId": 11680,
-      "tipo": "Projeto de Ementa à Lei Orgânica do Município",
+      "tipo": "Projeto de Emenda à Lei Orgânica do Município",
       "sigla": "EM",
       "numero": "2/2026",
       "ano": 2026,
@@ -1232,22 +1721,57 @@
         "Roberto Carósio Filho"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-10-26",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11680",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 7,
+      "votacoes": [
+        {
+          "id": 2260,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:54:33.731250-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11680"
+        },
+        {
+          "id": 2270,
+          "resultado": "Aprovado",
+          "sim": 9,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T14:14:06.344324-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11680"
+        }
+      ],
+      "totalTramitacoes": 9,
       "andamento": {
-        "id": 32027,
-        "data": "2026-11-13",
-        "status": "Proposição inclusa na Ordem do Dia",
-        "descricao": "INCLUSO PARA SEGUNDA DISCUSSÃO E SEGUNDA VOTAÇÃO NA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32107,
+        "data": "2026-11-17",
+        "status": "Aguardando promulgação da emenda à lei orgânica",
+        "descricao": "MATÉRIA ENVIADA PARA A MESA DIRETORA PARA PROMULGAÇÃO DA EMENDA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11680"
       },
       "historico": [
+        {
+          "id": 32107,
+          "data": "2026-11-17",
+          "status": "Aguardando promulgação da emenda à lei orgânica",
+          "descricao": "MATÉRIA ENVIADA PARA A MESA DIRETORA PARA PROMULGAÇÃO DA EMENDA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11680"
+        },
+        {
+          "id": 32103,
+          "data": "2026-11-16",
+          "status": "Proposição aprovada em 2º turno",
+          "descricao": "MATÉRIA APROVADA EM SEGUNDO TURNO DE VOTAÇÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11680"
+        },
         {
           "id": 32027,
           "data": "2026-11-13",
@@ -1333,22 +1857,57 @@
         "Roberto Carósio Filho"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-10-26",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11679",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 7,
+      "votacoes": [
+        {
+          "id": 2261,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:54:33.747577-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11679"
+        },
+        {
+          "id": 2271,
+          "resultado": "Aprovado",
+          "sim": 9,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T14:14:06.359069-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11679"
+        }
+      ],
+      "totalTramitacoes": 9,
       "andamento": {
-        "id": 32030,
-        "data": "2026-11-13",
-        "status": "Proposição inclusa na Ordem do Dia",
-        "descricao": "INCLUSO PARA SEGUNDA DISCUSSÃO E SEGUNDA VOTAÇÃO NA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32106,
+        "data": "2026-11-17",
+        "status": "Aguardando promulgação da resolução",
+        "descricao": "MATÉRIA ENVIADA PARA O GABINETE DA PRESIDÊNCIA PARA PROMULGAÇÃO DA RESOLUÇÃO.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11679"
       },
       "historico": [
+        {
+          "id": 32106,
+          "data": "2026-11-17",
+          "status": "Aguardando promulgação da resolução",
+          "descricao": "MATÉRIA ENVIADA PARA O GABINETE DA PRESIDÊNCIA PARA PROMULGAÇÃO DA RESOLUÇÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11679"
+        },
+        {
+          "id": 32104,
+          "data": "2026-11-16",
+          "status": "Proposição aprovada em 2º turno",
+          "descricao": "MATÉRIA APROVADA EM SEGUNDO TURNO DE VOTAÇÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11679"
+        },
         {
           "id": 32030,
           "data": "2026-11-13",
@@ -1474,22 +2033,61 @@
         "Mesa Diretora"
       ],
       "status": "nao-verificado",
-      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "situacao": "Matéria cadastrada no SAPL. Há votação(ões) registrada(s); consulte os resultados abaixo. Conclusão legislativa e eventual norma vinculada não confirmadas.",
       "data": "2026-10-21",
       "categoria": "Atividade legislativa",
       "fonte": "https://sapl.guariba.sp.leg.br/materia/11673",
       "origem": "sapl-api",
       "normas": [],
-      "votacoes": [],
-      "totalTramitacoes": 3,
+      "votacoes": [
+        {
+          "id": 2267,
+          "resultado": "Aprovado",
+          "sim": 10,
+          "nao": 0,
+          "abstencoes": 0,
+          "data": "2026-11-30T13:54:33.818933-03:00",
+          "observacao": "",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11673"
+        }
+      ],
+      "totalTramitacoes": 7,
       "andamento": {
-        "id": 31997,
-        "data": "2026-11-06",
-        "status": "Proposição inclusa no Expediente",
-        "descricao": "INCLUSO PARA LEITURA NA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32100,
+        "data": "2026-11-10",
+        "status": "Aguardando promulgação da resolução",
+        "descricao": "MATÉRIA ENVIADA PARA A MESA DIRETORA PARA PROMULGAÇÃO DA RESOLUÇÃO.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11673"
       },
       "historico": [
+        {
+          "id": 32100,
+          "data": "2026-11-10",
+          "status": "Aguardando promulgação da resolução",
+          "descricao": "MATÉRIA ENVIADA PARA A MESA DIRETORA PARA PROMULGAÇÃO DA RESOLUÇÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11673"
+        },
+        {
+          "id": 32089,
+          "data": "2026-11-09",
+          "status": "Proposição aprovada",
+          "descricao": "MATÉRIA APROVADA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11673"
+        },
+        {
+          "id": 32088,
+          "data": "2026-11-09",
+          "status": "Proposição inclusa na Ordem do Dia",
+          "descricao": "INCLUSA PARA VOTAÇÃO NA ORDEM DO DIA DA 36ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA MEDIANTE REQUERIMENTO DE URGÊNCIA APRESENTADO E APROVADO EM SESSÃO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11673"
+        },
+        {
+          "id": 32082,
+          "data": "2026-11-09",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM PLENÁRIO.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11673"
+        },
         {
           "id": 31997,
           "data": "2026-11-06",
@@ -2108,18 +2706,18 @@
       "votacoes": [],
       "totalTramitacoes": 6,
       "andamento": {
-        "id": 32024,
-        "data": "2026-11-13",
-        "status": "Proposição inclusa na Ordem do Dia",
-        "descricao": "INCLUSO PARA DISCUSSÃO E VOTAÇÃO NA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "id": 32108,
+        "data": "2026-11-16",
+        "status": "Proposição apresentada em Plenário",
+        "descricao": "MATÉRIA APRESENTADA EM AUDIÊNCIA PÚBLICA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11663"
       },
       "historico": [
         {
-          "id": 32024,
-          "data": "2026-11-13",
-          "status": "Proposição inclusa na Ordem do Dia",
-          "descricao": "INCLUSO PARA DISCUSSÃO E VOTAÇÃO NA 37ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "id": 32108,
+          "data": "2026-11-16",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM AUDIÊNCIA PÚBLICA.",
           "fonte": "https://sapl.guariba.sp.leg.br/materia/11663"
         },
         {
@@ -12797,7 +13395,7 @@
     {
       "id": "sapl-11514",
       "saplId": 11514,
-      "tipo": "Projeto de Ementa à Lei Orgânica do Município",
+      "tipo": "Projeto de Emenda à Lei Orgânica do Município",
       "sigla": "EM",
       "numero": "1/2026",
       "ano": 2026,
@@ -30157,7 +30755,7 @@
     {
       "id": "sapl-11308",
       "saplId": 11308,
-      "tipo": "Projeto de Ementa à Lei Orgânica do Município",
+      "tipo": "Projeto de Emenda à Lei Orgânica do Município",
       "sigla": "EM",
       "numero": "3/2025",
       "ano": 2025,
@@ -38874,7 +39472,7 @@
     {
       "id": "sapl-11215",
       "saplId": 11215,
-      "tipo": "Projeto de Ementa à Lei Orgânica do Município",
+      "tipo": "Projeto de Emenda à Lei Orgânica do Município",
       "sigla": "EM",
       "numero": "2/2025",
       "ano": 2025,
@@ -46658,7 +47256,7 @@
     {
       "id": "sapl-11105",
       "saplId": 11105,
-      "tipo": "Projeto de Ementa à Lei Orgânica do Município",
+      "tipo": "Projeto de Emenda à Lei Orgânica do Município",
       "sigla": "EM",
       "numero": "1/2025",
       "ano": 2025,
@@ -48538,7 +49136,7 @@
   "contagensApuracao": {
     "materiasComLeiVinculada": 153,
     "materiasComOutraNormaVinculada": 32,
-    "materiasComVotacao": 273
+    "materiasComVotacao": 288
   },
   "apuracaoTramitacao": "api-sapl",
   "detalhesTramitacao": "Histórico informado pelo SAPL; a última movimentação não equivale automaticamente à decisão final nem comprova execução administrativa."
