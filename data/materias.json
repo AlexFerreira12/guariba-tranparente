@@ -1,13 +1,173 @@
 {
   "origem": "sapl-api",
-  "atualizadoEm": "2026-11-30",
+  "atualizadoEm": "2026-12-02",
   "cobertura": "Matérias de 2025 e 2026 devolvidas pela API pública do SAPL de Guariba na última coleta; tramitação, votações e sanção não auditadas automaticamente.",
   "anos": {
     "2025": 371,
-    "2026": 228
+    "2026": 234
   },
   "fonte": "https://sapl.guariba.sp.leg.br/",
   "materias": [
+    {
+      "id": "sapl-11708",
+      "saplId": 11708,
+      "tipo": "Projeto de Lei",
+      "sigla": "PL",
+      "numero": "64/2026",
+      "ano": 2026,
+      "titulo": "DISPÕE SOBRE O ACRÉSCIMOS DE DISPOSITIVOS NA LEI Nº 3.418, DE 4 DE MAIO DE 2021, QUE CRIOU O CONSELHO MUNICIPAL DE ACOMPANHAMENTO E CONTROLE SOCI…",
+      "resumo": "DISPÕE SOBRE O ACRÉSCIMOS DE DISPOSITIVOS NA LEI Nº 3.418, DE 4 DE MAIO DE 2021, QUE CRIOU O CONSELHO MUNICIPAL DE ACOMPANHAMENTO E CONTROLE SOCIAL DO FUNDO DE MANUTENÇÃO EM DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO, E DÁ OUTRA PROVIDÊNCIA.",
+      "autores": [],
+      "autoresOficiais": [
+        "Prefeito Municipal"
+      ],
+      "status": "nao-verificado",
+      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "data": "2026-12-01",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11708",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
+    {
+      "id": "sapl-11707",
+      "saplId": 11707,
+      "tipo": "Indicação",
+      "sigla": "IND",
+      "numero": "102/2026",
+      "ano": 2026,
+      "titulo": "Indica ao Chefe do Executivo Municipal que determine ao setor competente da Prefeitura a realização de parcerias com clínicas veterinárias do Mun…",
+      "resumo": "Indica ao Chefe do Executivo Municipal que determine ao setor competente da Prefeitura a realização de parcerias com clínicas veterinárias do Município, visando à realização de procedimentos de castração de cães e gatos, contribuindo para o controle populacional de animais e a promoção da saúde e do bem-estar animal.",
+      "autores": [
+        "cassio-santa-cruz"
+      ],
+      "autoresOficiais": [
+        "Cassio Santa Cruz"
+      ],
+      "status": "solicitado",
+      "situacao": "Indicação registrada no SAPL; execução não comprovada automaticamente.",
+      "data": "2026-12-01",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11707",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
+    {
+      "id": "sapl-11706",
+      "saplId": 11706,
+      "tipo": "Indicação",
+      "sigla": "IND",
+      "numero": "101/2026",
+      "ano": 2026,
+      "titulo": "Indica ao Chefe do Executivo Municipal estudos visando à concessão de Bônus Natalino aos servidores públicos municipais da Prefeitura Municipal d…",
+      "resumo": "Indica ao Chefe do Executivo Municipal estudos visando à concessão de Bônus Natalino aos servidores públicos municipais da Prefeitura Municipal de Guariba, por ocasião das festividades de final de ano.",
+      "autores": [
+        "cassio-santa-cruz"
+      ],
+      "autoresOficiais": [
+        "Cassio Santa Cruz"
+      ],
+      "status": "solicitado",
+      "situacao": "Indicação registrada no SAPL; execução não comprovada automaticamente.",
+      "data": "2026-12-01",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11706",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
+    {
+      "id": "sapl-11705",
+      "saplId": 11705,
+      "tipo": "Indicação",
+      "sigla": "IND",
+      "numero": "100/2026",
+      "ano": 2026,
+      "titulo": "Indica ao Chefe do Executivo Municipal que estudos sejam realizados pelo setor competente da prefeitura no sentido de avaliar a redução gradual d…",
+      "resumo": "Indica ao Chefe do Executivo Municipal que estudos sejam realizados pelo setor competente da prefeitura no sentido de avaliar a redução gradual do número de alunos nas turmas mais numerosas da rede municipal, com prioridade para as creches, a pré-escola e as turmas de alfabetização.",
+      "autores": [
+        "anselmo-gimenes"
+      ],
+      "autoresOficiais": [
+        "Anselmo Gimenes"
+      ],
+      "status": "solicitado",
+      "situacao": "Indicação registrada no SAPL; execução não comprovada automaticamente.",
+      "data": "2026-12-01",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11705",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
+    {
+      "id": "sapl-11704",
+      "saplId": 11704,
+      "tipo": "Indicação",
+      "sigla": "IND",
+      "numero": "99/2026",
+      "ano": 2026,
+      "titulo": "Indica ao Chefe do Executivo Municipal que estudos sejam realizados pelo setor competente da prefeitura no sentido de verificar em conjunto com o…",
+      "resumo": "Indica ao Chefe do Executivo Municipal que estudos sejam realizados pelo setor competente da prefeitura no sentido de verificar em conjunto com os setores de Recursos Humanos, Jurídico e Finanças, se já existe planejamento para adequar as jornadas e os descansos semanais à Emenda Constitucional nº 141/2026, inclusive quanto à adoção da escala 5x2, onde aplicável. Caso o planejamento ainda não exista, proponho sua elaboração com prioridade.",
+      "autores": [
+        "anselmo-gimenes"
+      ],
+      "autoresOficiais": [
+        "Anselmo Gimenes"
+      ],
+      "status": "solicitado",
+      "situacao": "Indicação registrada no SAPL; execução não comprovada automaticamente.",
+      "data": "2026-12-01",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11704",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
+    {
+      "id": "sapl-11703",
+      "saplId": 11703,
+      "tipo": "Requerimento",
+      "sigla": "REQ",
+      "numero": "15/2026",
+      "ano": 2026,
+      "titulo": "Requer ao Chefe do Executivo Municipal que o setor competente informe a esta Casa, informações sobre os critérios de formação e a quantidade de a…",
+      "resumo": "Requer ao Chefe do Executivo Municipal que o setor competente informe a esta Casa, informações sobre os critérios de formação e a quantidade de alunos por turma na rede municipal de ensino de Guariba.",
+      "autores": [
+        "anselmo-gimenes"
+      ],
+      "autoresOficiais": [
+        "Anselmo Gimenes"
+      ],
+      "status": "nao-verificado",
+      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "data": "2026-12-01",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11703",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
     {
       "id": "sapl-11702",
       "saplId": 11702,
