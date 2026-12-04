@@ -12,6 +12,34 @@
   "anoFinal": 2026,
   "registros": [
     {
+      "id": "48664304000180-1-000293/2026",
+      "objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA NA PRESTACAO DE SERVICOS DE INSPECAO PREVENTIVA PERIODICA  HIGIENIZACAO  MANUTENCAO CORRETIVA  INSTALACAO DE APARELHOS DE AR CONDICIONADO  COM FORNECIMENTO DE MAO DE OBRA E MATERIAL.  e CONTRATACAO DE EMPRESA ESPECIALIZADA NA PRESTACAO DE SERVICOS DE INSPECAO PREVENTIVA PERIODICA  HIGIENIZACAO  MANUTENCAO CORRETIVA  INSTALACAO DE APARELHOS DE AR CONDICIONADO  COM FORNECIMENTO DE MAO DE OBRA E MATERIAL.",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-03",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
+      "id": "48664304000180-1-000292/2026",
+      "objeto": "Registro de Precos para futura aquisicao parcelada de baterias automotivas  lubrificantes  correlatos e materiais de oficina  destinados a manutencao preventiva e corretiva dos veiculos  maquinas e equipamentos da frota municipal de Guariba.",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-03",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
       "id": "48664304000180-1-000291/2026",
       "objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA PARA PRESTACAO DE SERVICOS DE CAPTURA  APREENSAO ACOLHIMENTO  CONTENCAO  TRANSPORTE  ALOJAMENTO ACOLHIMENTO  GUARDA  MANEJO E MANUTENCAO DE ANIMAIS ENCONTRADOS NO MUNICIPIO.",
       "modalidade": "Pregão - Eletrônico",
@@ -285,8 +313,8 @@
       "publicadoEm": "2026-11-09",
       "anoCompra": 2026,
       "situacao": "Divulgada no PNCP",
-      "valorEstimado": null,
-      "valorHomologado": null,
+      "valorEstimado": 197619.5,
+      "valorHomologado": 165300.0,
       "orgao": "MUNICIPIO DE GUARIBA",
       "cnpj": "48664304000180",
       "fonte": "https://pncp.gov.br/app/editais"
@@ -7558,5 +7586,5 @@
       "fonte": "https://pncp.gov.br/app/editais"
     }
   ],
-  "atualizadoEm": "2026-12-03"
+  "atualizadoEm": "2026-12-04"
 }
