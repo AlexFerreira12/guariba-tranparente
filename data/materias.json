@@ -1,13 +1,94 @@
 {
   "origem": "sapl-api",
-  "atualizadoEm": "2026-12-04",
+  "atualizadoEm": "2026-12-05",
   "cobertura": "Matérias de 2025 e 2026 devolvidas pela API pública do SAPL de Guariba na última coleta; tramitação, votações e sanção não auditadas automaticamente.",
   "anos": {
     "2025": 371,
-    "2026": 239
+    "2026": 243
   },
   "fonte": "https://sapl.guariba.sp.leg.br/",
   "materias": [
+    {
+      "id": "sapl-11716",
+      "saplId": 11716,
+      "tipo": "Indicação",
+      "sigla": "IND",
+      "numero": "105/2026",
+      "ano": 2026,
+      "titulo": "Indica à Mesa que providências sejam tomadas pela Secretaria da Casa no sentido de que, assim que houver disponibilidade em novos loteamentos, se…",
+      "resumo": "Indica à Mesa que providências sejam tomadas pela Secretaria da Casa no sentido de que, assim que houver disponibilidade em novos loteamentos, seja denominada via ou espaço público com o nome de NERO VITRANI, carinhosamente conhecido como Senhor Nelo.",
+      "autores": [
+        "fabiano-da-bocha"
+      ],
+      "autoresOficiais": [
+        "Fabiano Da Bocha"
+      ],
+      "status": "solicitado",
+      "situacao": "Indicação registrada no SAPL; execução não comprovada automaticamente.",
+      "data": "2026-12-04",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11716",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
+    {
+      "id": "sapl-11715",
+      "saplId": 11715,
+      "tipo": "Indicação",
+      "sigla": "IND",
+      "numero": "104/2026",
+      "ano": 2026,
+      "titulo": "Indica ao Chefe do Executivo Municipal que estudos sejam realizados pelo setor competente da prefeitura, visando à fiscalização e à notificação d…",
+      "resumo": "Indica ao Chefe do Executivo Municipal que estudos sejam realizados pelo setor competente da prefeitura, visando à fiscalização e à notificação das empresas prestadoras de serviços de internet e da concessionária de energia elétrica – CPFL, para que, promovam a regularização, o reparo e a retirada dos cabos de fibra óptica e demais fiações que permanecem caídos, soltos ou pendurados junto aos postes de energia elétrica em diversas vias públicas do município, desde o vendaval ocorrido em 24 de julho de 2026, sem que tenham sido adotadas providências suficientes para a regularização da situação, o que pode colocar em risco a segurança da população.",
+      "autores": [
+        "roberto-carosio-filho"
+      ],
+      "autoresOficiais": [
+        "Roberto Carósio Filho"
+      ],
+      "status": "solicitado",
+      "situacao": "Indicação registrada no SAPL; execução não comprovada automaticamente.",
+      "data": "2026-12-04",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11715",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
+    {
+      "id": "sapl-11714",
+      "saplId": 11714,
+      "tipo": "Indicação",
+      "sigla": "IND",
+      "numero": "103/2026",
+      "ano": 2026,
+      "titulo": "Indica ao Chefe do Executivo Municipal que estudos sejam realizados pelo setor competente da prefeitura, visando à recuperação da estrutura e à r…",
+      "resumo": "Indica ao Chefe do Executivo Municipal que estudos sejam realizados pelo setor competente da prefeitura, visando à recuperação da estrutura e à reinstalação da cobertura do ponto de ônibus, instalado nas proximidades da entrada do Complexo de Chácaras Recanto dos Guerreiros, localizado na Rodovia José Corona, que se encontra danificado, deixando os usuários do transporte coletivo desprotegidos, especialmente neste período de chuvas, bem como ao reparo ou à substituição da lixeira instalada próximo ao mesmo local, que também está danificada.",
+      "autores": [
+        "roberto-carosio-filho"
+      ],
+      "autoresOficiais": [
+        "Roberto Carósio Filho"
+      ],
+      "status": "solicitado",
+      "situacao": "Indicação registrada no SAPL; execução não comprovada automaticamente.",
+      "data": "2026-12-04",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11714",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
     {
       "id": "sapl-11711",
       "saplId": 11711,
@@ -29,9 +110,37 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 0,
-      "andamento": null,
-      "historico": []
+      "totalTramitacoes": 3,
+      "andamento": {
+        "id": 32132,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa no Expediente",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "fonte": "https://sapl.guariba.sp.leg.br/materia/11711"
+      },
+      "historico": [
+        {
+          "id": 32132,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11711"
+        },
+        {
+          "id": 32123,
+          "data": "2026-12-02",
+          "status": "Aguardando emissão de pareceres",
+          "descricao": "Matéria enviada para emissão dos pareceres.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11711"
+        },
+        {
+          "id": 32122,
+          "data": "2026-12-02",
+          "status": "Matéria apresenta para discussão preliminar",
+          "descricao": "Inclusa para discussões preliminares.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11711"
+        }
+      ]
     },
     {
       "id": "sapl-11713",
@@ -54,15 +163,22 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 3,
       "andamento": {
-        "id": 32118,
-        "data": "2026-12-02",
-        "status": "Aguardando emissão de pareceres",
-        "descricao": "Matéria enviada para emissão dos pareceres.",
+        "id": 32134,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa no Expediente",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11713"
       },
       "historico": [
+        {
+          "id": 32134,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11713"
+        },
         {
           "id": 32118,
           "data": "2026-12-02",
@@ -122,15 +238,22 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 3,
       "andamento": {
-        "id": 32116,
-        "data": "2026-12-02",
-        "status": "Aguardando emissão de pareceres",
-        "descricao": "Matéria enviada para emissão dos pareceres.",
+        "id": 32133,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa no Expediente",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11712"
       },
       "historico": [
+        {
+          "id": 32133,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11712"
+        },
         {
           "id": 32116,
           "data": "2026-12-02",
@@ -190,15 +313,22 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 3,
       "andamento": {
-        "id": 32114,
-        "data": "2026-12-02",
-        "status": "Aguardando emissão de pareceres",
-        "descricao": "Matéria enviada para emissão dos pareceres.",
+        "id": 32131,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa no Expediente",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11710"
       },
       "historico": [
+        {
+          "id": 32131,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11710"
+        },
         {
           "id": 32114,
           "data": "2026-12-02",
@@ -258,15 +388,22 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 2,
+      "totalTramitacoes": 3,
       "andamento": {
-        "id": 32112,
-        "data": "2026-12-02",
-        "status": "Aguardando emissão de pareceres",
-        "descricao": "Matéria enviada para emissão dos pareceres.",
+        "id": 32130,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa no Expediente",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11709"
       },
       "historico": [
+        {
+          "id": 32130,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11709"
+        },
         {
           "id": 32112,
           "data": "2026-12-02",
@@ -444,6 +581,31 @@
       "historico": []
     },
     {
+      "id": "sapl-11717",
+      "saplId": 11717,
+      "tipo": "Atos da Mesa",
+      "sigla": "ATO",
+      "numero": "5/2026",
+      "ano": 2026,
+      "titulo": "DISPÕE SOBRE A AUTORIZAÇÃO PARA CONFECÇÃO DE NOVA PLACA DO TÍTULO DE CIDADÃO BENEMÉRITO GUARIBENSE CONCEDIDO AO SENHOR ALCIDES VICENTIN, EM SUBST…",
+      "resumo": "DISPÕE SOBRE A AUTORIZAÇÃO PARA CONFECÇÃO DE NOVA PLACA DO TÍTULO DE CIDADÃO BENEMÉRITO GUARIBENSE CONCEDIDO AO SENHOR ALCIDES VICENTIN, EM SUBSTITUIÇÃO À PLACA ORIGINAL, DANIFICADA EM DECORRÊNCIA DE INCÊNDIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "autores": [],
+      "autoresOficiais": [
+        "Mesa Diretora"
+      ],
+      "status": "nao-verificado",
+      "situacao": "Matéria cadastrada no SAPL. Conclusão legislativa e eventual norma vinculada não confirmadas.",
+      "data": "2026-11-23",
+      "categoria": "Atividade legislativa",
+      "fonte": "https://sapl.guariba.sp.leg.br/materia/11717",
+      "origem": "sapl-api",
+      "normas": [],
+      "votacoes": [],
+      "totalTramitacoes": 0,
+      "andamento": null,
+      "historico": []
+    },
+    {
       "id": "sapl-11702",
       "saplId": 11702,
       "tipo": "Projeto de Lei",
@@ -464,9 +626,37 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 0,
-      "andamento": null,
-      "historico": []
+      "totalTramitacoes": 3,
+      "andamento": {
+        "id": 32129,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa no Expediente",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "fonte": "https://sapl.guariba.sp.leg.br/materia/11702"
+      },
+      "historico": [
+        {
+          "id": 32129,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11702"
+        },
+        {
+          "id": 32124,
+          "data": "2026-11-17",
+          "status": "Aguardando emissão de pareceres",
+          "descricao": "Matéria enviada para emissão dos pareceres.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11702"
+        },
+        {
+          "id": 32119,
+          "data": "2026-11-17",
+          "status": "Matéria apresenta para discussão preliminar",
+          "descricao": "Inclusa para discussões preliminares.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11702"
+        }
+      ]
     },
     {
       "id": "sapl-11701",
@@ -911,9 +1101,37 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 0,
-      "andamento": null,
-      "historico": []
+      "totalTramitacoes": 3,
+      "andamento": {
+        "id": 32128,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa no Expediente",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "fonte": "https://sapl.guariba.sp.leg.br/materia/11693"
+      },
+      "historico": [
+        {
+          "id": 32128,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11693"
+        },
+        {
+          "id": 32125,
+          "data": "2026-11-10",
+          "status": "Aguardando emissão de pareceres",
+          "descricao": "Matéria enviada para emissão dos pareceres.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11693"
+        },
+        {
+          "id": 32120,
+          "data": "2026-11-10",
+          "status": "Matéria apresenta para discussão preliminar",
+          "descricao": "Inclusa para discussões preliminares.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11693"
+        }
+      ]
     },
     {
       "id": "sapl-11692",
@@ -1638,9 +1856,37 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 0,
-      "andamento": null,
-      "historico": []
+      "totalTramitacoes": 3,
+      "andamento": {
+        "id": 32127,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa no Expediente",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "fonte": "https://sapl.guariba.sp.leg.br/materia/11678"
+      },
+      "historico": [
+        {
+          "id": 32127,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11678"
+        },
+        {
+          "id": 32126,
+          "data": "2026-10-29",
+          "status": "Aguardando emissão de pareceres",
+          "descricao": "Matéria enviada para emissão dos pareceres.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11678"
+        },
+        {
+          "id": 32121,
+          "data": "2026-10-29",
+          "status": "Matéria apresenta para discussão preliminar",
+          "descricao": "Inclusa para discussões preliminares.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11678"
+        }
+      ]
     },
     {
       "id": "sapl-11681",
@@ -3139,15 +3385,22 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 6,
+      "totalTramitacoes": 7,
       "andamento": {
-        "id": 32108,
-        "data": "2026-11-16",
-        "status": "Proposição apresentada em Plenário",
-        "descricao": "MATÉRIA APRESENTADA EM AUDIÊNCIA PÚBLICA.",
+        "id": 32135,
+        "data": "2026-12-04",
+        "status": "Proposição inclusa na Ordem do Dia",
+        "descricao": "MATÉRIA INCLUSA PARA DISCUSSÃO E VOTAÇÃO NA ORDEM DO DIA DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11663"
       },
       "historico": [
+        {
+          "id": 32135,
+          "data": "2026-12-04",
+          "status": "Proposição inclusa na Ordem do Dia",
+          "descricao": "MATÉRIA INCLUSA PARA DISCUSSÃO E VOTAÇÃO NA ORDEM DO DIA DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11663"
+        },
         {
           "id": 32108,
           "data": "2026-11-16",
