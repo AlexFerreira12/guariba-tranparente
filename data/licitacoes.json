@@ -12,6 +12,20 @@
   "anoFinal": 2026,
   "registros": [
     {
+      "id": "48664304000180-1-000301/2026",
+      "objeto": "AQUISICAO DE EQUIPAMENTOS  MATERIAIS E ACESSORIOS DESTINADOS AO DEPARTAMENTO DE FISIOTERAPIA DA SECRETARIA MUNICIPAL DE SAUDE.  e AQUISICAO DE MATERIAIS  EQUIPAMENTOS E ACESSORIOS DESTINADOS AO DEPARTAMENTO DE FISIOTERAPIA DA SECRETARIA MUNICIPAL DE SAUDE.",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-16",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
       "id": "48664304000180-1-000298/2026",
       "objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA  COM FORNECIMENTO DE MATERIAIS E MAO DE OBRA PARA EXECUCAO DE SERVICOS DESTINADOS AO RESTABELECIMENTO DA ILUMINACAO PUBLICA E DAS INSTALACOES ELETRICAS DE PRACAS E AREAS VERDES DO MUNICIPIO.",
       "modalidade": "Dispensa",
