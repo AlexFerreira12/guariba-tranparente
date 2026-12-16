@@ -160,7 +160,7 @@
       "anoCompra": 2026,
       "situacao": "Divulgada no PNCP",
       "valorEstimado": 125500.0,
-      "valorHomologado": null,
+      "valorHomologado": 125500.0,
       "orgao": "MUNICIPIO DE GUARIBA",
       "cnpj": "48664304000180",
       "fonte": "https://pncp.gov.br/app/editais"
@@ -201,8 +201,8 @@
       "publicadoEm": "2026-11-13",
       "anoCompra": 2026,
       "situacao": "Divulgada no PNCP",
-      "valorEstimado": null,
-      "valorHomologado": null,
+      "valorEstimado": 81033.34,
+      "valorHomologado": 25300.0,
       "orgao": "MUNICIPIO DE GUARIBA",
       "cnpj": "48664304000180",
       "fonte": "https://pncp.gov.br/app/editais"
@@ -677,8 +677,8 @@
       "publicadoEm": "2026-10-13",
       "anoCompra": 2026,
       "situacao": "Divulgada no PNCP",
-      "valorEstimado": null,
-      "valorHomologado": null,
+      "valorEstimado": 594000.0,
+      "valorHomologado": 288000.0,
       "orgao": "MUNICIPIO DE GUARIBA",
       "cnpj": "48664304000180",
       "fonte": "https://pncp.gov.br/app/editais"
@@ -747,8 +747,8 @@
       "publicadoEm": "2026-10-07",
       "anoCompra": 2026,
       "situacao": "Divulgada no PNCP",
-      "valorEstimado": null,
-      "valorHomologado": null,
+      "valorEstimado": 483010.61,
+      "valorHomologado": 438111.93,
       "orgao": "MUNICIPIO DE GUARIBA",
       "cnpj": "48664304000180",
       "fonte": "https://pncp.gov.br/app/editais"
@@ -7642,5 +7642,5 @@
       "fonte": "https://pncp.gov.br/app/editais"
     }
   ],
-  "atualizadoEm": "2026-12-10"
+  "atualizadoEm": "2026-12-16"
 }
