@@ -1,6 +1,6 @@
 {
   "origem": "sapl-api",
-  "atualizadoEm": "2026-12-15",
+  "atualizadoEm": "2026-12-16",
   "cobertura": "Matérias de 2025 e 2026 devolvidas pela API pública do SAPL de Guariba na última coleta; tramitação, votações e sanção não auditadas automaticamente.",
   "anos": {
     "2025": 371,
@@ -2236,15 +2236,29 @@
       "origem": "sapl-api",
       "normas": [],
       "votacoes": [],
-      "totalTramitacoes": 3,
+      "totalTramitacoes": 5,
       "andamento": {
-        "id": 32127,
-        "data": "2026-12-04",
+        "id": 32161,
+        "data": "2026-12-14",
         "status": "Proposição inclusa no Expediente",
-        "descricao": "MATÉRIA INCLUSA PARA LEITURA NO EXPEDIENTE DA 38ª SESSÃO ORDINÁRIA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+        "descricao": "MATÉRIA INCLUSA PARA LEITURA NA 11ª AUDIÊNCIA PÚBLICA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
         "fonte": "https://sapl.guariba.sp.leg.br/materia/11678"
       },
       "historico": [
+        {
+          "id": 32161,
+          "data": "2026-12-14",
+          "status": "Proposição inclusa no Expediente",
+          "descricao": "MATÉRIA INCLUSA PARA LEITURA NA 11ª AUDIÊNCIA PÚBLICA DA 2ª SESSÃO LEGISLATIVA DA 19ª LEGISLATURA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11678"
+        },
+        {
+          "id": 32160,
+          "data": "2026-12-07",
+          "status": "Proposição apresentada em Plenário",
+          "descricao": "MATÉRIA APRESENTADA EM AUDIÊNCIA PÚBLICA.",
+          "fonte": "https://sapl.guariba.sp.leg.br/materia/11678"
+        },
         {
           "id": 32127,
           "data": "2026-12-04",
