@@ -12,6 +12,62 @@
   "anoFinal": 2026,
   "registros": [
     {
+      "id": "48664304000180-1-000305/2026",
+      "objeto": "CONTRATACAO DE SERVICOS TECNICOS PROFISSIONAIS ESPECIALIZADOS PARA A ELABORACAO DE CALCULOS JUDICIAIS  NAS ESFERAS ESTADUAL  FEDERAL  TRABALHISTA E CIVEL  BEM COMO CALCULOS EXTRAJUDICIAIS  DESTINADOS A ATENDER AS DEMANDAS DO DEPARTAMENTO JURIDICO MUNICIPAL  EM DECORRENCIA DE SUA ATUACAO DIARIA EM ACOES JUDICIAIS.",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-16",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
+      "id": "48664304000180-1-000304/2026",
+      "objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA NA PRESTACAO DE SERVICOS DE LIMPEZA  HIGIENIZACAO E DESINFECCAO DE CAIXAS DAGUA E RESERVATORIOS DE AGUA DOS PREDIOS PUBLICOS MUNICIPAIS.",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-16",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
+      "id": "48664304000180-1-000303/2026",
+      "objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA PARA EXECUCAO DE SERVICOS DE MANUTENCAO CORRETIVA EM CAMARAS DE CONSERVACAO DE VACINAS.  e CONTRATACAO DE EMPRESA ESPECIALIZADA PARA A EXECUCAO DE SERVICOS DE MANUTENCAO CORRETIVA EM CAMARAS DE CONSERVACAO DE VACINAS.",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-16",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
+      "id": "48664304000180-1-000302/2026",
+      "objeto": "AQUISICAO DE 100 MUDAS DE ESPECIES ARBOREAS  COMPREENDENDO 20 MUDAS DE IPE BRANCO  20 MUDAS DE IPE  ROXO   20 MUDAS DE IPE  AMARELO   20 MUDAS DE ALDRAGO E  20 MUDAS DE SAPUCAIA  DESTINADA A RECUPERACAO AMBIENTAL DO MUNICIPIO",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-16",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
       "id": "48664304000180-1-000301/2026",
       "objeto": "AQUISICAO DE EQUIPAMENTOS  MATERIAIS E ACESSORIOS DESTINADOS AO DEPARTAMENTO DE FISIOTERAPIA DA SECRETARIA MUNICIPAL DE SAUDE.  e AQUISICAO DE MATERIAIS  EQUIPAMENTOS E ACESSORIOS DESTINADOS AO DEPARTAMENTO DE FISIOTERAPIA DA SECRETARIA MUNICIPAL DE SAUDE.",
       "modalidade": "Pregão - Eletrônico",
@@ -7656,5 +7712,5 @@
       "fonte": "https://pncp.gov.br/app/editais"
     }
   ],
-  "atualizadoEm": "2026-12-16"
+  "atualizadoEm": "2026-12-17"
 }
