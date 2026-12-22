@@ -12,6 +12,34 @@
   "anoFinal": 2026,
   "registros": [
     {
+      "id": "48664304000180-1-000309/2026",
+      "objeto": "AQUISICAO DE MATERIAL BASICO PARA CONSTRUCAO",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-22",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
+      "id": "48664304000180-1-000308/2026",
+      "objeto": "AQUISICAO DE MATERIAIS HIDRAULICOS  DESTINADOS A MANUTENCAO PREVENTIVA E CORRETIVA DE PROPRIOS PUBLICOS  REDES HIDRAULICAS  REFORMAS  AMPLIACOES E DEMAIS DEMANDAS OPERACIONAIS DAS SECRETARIAS.",
+      "modalidade": "Pregão - Eletrônico",
+      "modalidadeId": 6,
+      "publicadoEm": "2026-12-22",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": null,
+      "valorHomologado": null,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
       "id": "48664304000180-1-000305/2026",
       "objeto": "CONTRATACAO DE SERVICOS TECNICOS PROFISSIONAIS ESPECIALIZADOS PARA A ELABORACAO DE CALCULOS JUDICIAIS  NAS ESFERAS ESTADUAL  FEDERAL  TRABALHISTA E CIVEL  BEM COMO CALCULOS EXTRAJUDICIAIS  DESTINADOS A ATENDER AS DEMANDAS DO DEPARTAMENTO JURIDICO MUNICIPAL  EM DECORRENCIA DE SUA ATUACAO DIARIA EM ACOES JUDICIAIS.",
       "modalidade": "Pregão - Eletrônico",
@@ -327,8 +355,8 @@
       "publicadoEm": "2026-11-13",
       "anoCompra": 2026,
       "situacao": "Divulgada no PNCP",
-      "valorEstimado": null,
-      "valorHomologado": null,
+      "valorEstimado": 21718.6,
+      "valorHomologado": 18362.5,
       "orgao": "MUNICIPIO DE GUARIBA",
       "cnpj": "48664304000180",
       "fonte": "https://pncp.gov.br/app/editais"
@@ -7712,5 +7740,5 @@
       "fonte": "https://pncp.gov.br/app/editais"
     }
   ],
-  "atualizadoEm": "2026-12-17"
+  "atualizadoEm": "2026-12-22"
 }
