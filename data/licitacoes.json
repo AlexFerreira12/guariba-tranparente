@@ -12,6 +12,20 @@
   "anoFinal": 2026,
   "registros": [
     {
+      "id": "48664304000180-1-000310/2026",
+      "objeto": "Contratacao emergencial de locacao de caminhoes com carroceria de no minimo 6 0 m  e capacidade de carga de no minimo 3.000 kg  com motorista  em diarias de 8 horas  para transporte de telhas  materiais e equipamentos  mao de obra  em diarias de 8 horas  para manutencao e instalacao de telhados e coberturas de residencias  e  locacao de caminhao pipa com motorista",
+      "modalidade": "Dispensa",
+      "modalidadeId": 8,
+      "publicadoEm": "2026-12-23",
+      "anoCompra": 2026,
+      "situacao": "Divulgada no PNCP",
+      "valorEstimado": 97980.0,
+      "valorHomologado": 97980.0,
+      "orgao": "MUNICIPIO DE GUARIBA",
+      "cnpj": "48664304000180",
+      "fonte": "https://pncp.gov.br/app/editais"
+    },
+    {
       "id": "48664304000180-1-000309/2026",
       "objeto": "AQUISICAO DE MATERIAL BASICO PARA CONSTRUCAO",
       "modalidade": "Pregão - Eletrônico",
@@ -7740,5 +7754,5 @@
       "fonte": "https://pncp.gov.br/app/editais"
     }
   ],
-  "atualizadoEm": "2026-12-22"
+  "atualizadoEm": "2026-12-24"
 }
